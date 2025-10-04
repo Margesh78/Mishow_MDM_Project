@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiShow - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        #home {
+            margin-top: 60px;
+            background-color: #ecf0f1;
+            text-align: center;
+            padding: 8rem 2rem;
+        }
+
+        #home h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        #home p {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        #about {
+            background-color: white;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .shop-btn {
+            display: inline-block;
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+        }
+
+        #products {
+            background-color: #f9f9f9;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .product-card {
+            background-color: white;
+            padding: 2rem;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        .product-card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .product-card p {
+            color: #666;
+        }
+
+        .product-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #ddd;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+        }
+
+        #gallery {
+            background-color: white;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            height: 250px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 1.2rem;
+        }
+
+        #contact {
+            background-color: #ecf0f1;
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-info {
+            margin-bottom: 2rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        input,
+        textarea {
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            font-size: 1rem;
+            font-family: Arial, sans-serif;
+        }
+
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #34495e;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">MiShow</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Welcome to MiShow</h1>
+        <p>Your trusted partner for quality products and services</p>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <p>MiShow is dedicated to providing exceptional products and services to our valued customers. With years of
+                experience in the industry, we have built a reputation for quality, reliability, and customer
+                satisfaction.</p>
+            <p>Our team is committed to innovation and excellence, ensuring that every product we offer meets the
+                highest standards. We believe in building lasting relationships with our customers based on trust and
+                mutual respect.</p>
+            <p>Thank you for choosing MiShow. We look forward to serving you!</p>
+            <a href="https://www.meesho.com/?srsltid=AfmBOoouAZyyQWjA5cZsWbb5SNNKlYru_Wtur0MScizJ25TpLabyGE-S"
+                class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <a
+            href="https://www.meesho.com/search?q=footwear%20for%20man&searchType=autosuggest&searchIdentifier=text_search">
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-placeholder">
+                        <img src="https://img.freepik.com/free-photo/fashion-shoes-sneakers_1203-7529.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Footwere" width="100%" height="100%">
+                    </div>
+                    <h3>Footwere</h3>
+                    <p>Step into your style</p>
+                </div>
+        </a>
+
+       <a href="https://www.meesho.com/search?q=cloths&searchType=manual&searchIdentifier=text_search"> <div class="product-card">
+            <div class="product-placeholder">
+                <img src="https://images.picxy.com/cache/2020/10/3/c1bf63a8ff52d9ec8b5318362c73308a.jpg" alt="Cloths"
+                    width="100%" height="100%">
+            </div>
+            <h3>Cloths</h3>
+            <p>Style that speaks</p>
+        </div>
+    </a>
+    <a href="https://www.meesho.com/search?q=cosmatics&searchType=manual&searchIdentifier=text_search">
+        <div class="product-card">
+            <div class="product-placeholder">
+                <img src="https://img.freepik.com/premium-photo/natural-beauty-products-white-table_69064-2314.jpg?w=360"
+                    alt="cosmatics" width="100%" height="100%">
+            </div>
+            <h3>Cosmatics</h3>
+            <p>Glow your own way</p>
+        </div>
+    </a>
+    <a href="https://www.meesho.com/search?q=electronics&searchType=manual&searchIdentifier=text_search">
+        <div class="product-card">
+            <div class="product-placeholder">
+                <img src="https://img.freepik.com/free-photo/modern-stationary-collection-arrangement_23-2149309643.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="Electronics" width="100%" height="100%">
+            </div>
+            <h3>Electronics</h3>
+            <p>Smart choices, smarter living.</p>
+        </div>
+        </div>
+    </a>
+    </section>
+
+    <section id="offers">
+        <h2>Special Offers</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.meesho.com/images/marketing/1758189302519.webp" alt="image1" width="100%"
+                    height="100%">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.meesho.com/images/marketing/1758189349962.webp" alt="image1" width="100%"
+                    height="100%">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.meesho.com/images/marketing/1758189394066.webp" alt="image1" width="100%"
+                    height="100%">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.meesho.com/images/marketing/1758189448637.webp" alt="image1" width="100%"
+                    height="100%">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.meesho.com/images/marketing/1758189484873.webp" alt="image1" width="100%"
+                    height="100%">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.meesho.com/images/marketing/1758189895175.webp" alt="image1" width="100%"
+                    height="100%">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <p><strong>Email:</strong>24kokdem@rbunagpur.in</p>
+                <p><strong>Phone:</strong> +91 xxxxx</p>
+                <p><strong>Address:</strong>Umred,India</p>
+            </div>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy;All Right Reserved 2025.Design and Developed by Margesh_K</p>
+    </footer>
+</body>
+
+</html>
